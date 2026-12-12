@@ -9,15 +9,13 @@
 
 ---
 
-## 2. Private Security & Clinical-Safety Defect Reporting
+## 2. Report a vulnerability privately
 
-- **Do NOT post exploitable security vulnerabilities, passphrase-protected files, or real facility exports in public GitHub Issues.**
-- Report security vulnerabilities, schema-bypass defects, or high-consequence instructional errors privately via **GitHub Private Vulnerability Reporting** (`Security → Report a vulnerability` on `https://github.com/mostafase`) or direct maintainer contact on [`@mostafase`](https://github.com/mostafase).
-- Include:
-  1. Toolkit version, commit hash or `SHA256SUMS.txt` digest, OS, and browser version.
-  2. Minimal synthetic reproduction steps (**never** attach real staff, patient, or identifiable facility data).
-  3. Potential security, privacy, or training-safety impact.
-- Confirmed defects will be documented with affected versions, workflow impact, fix version, and regression test coverage in `tests/` following coordinated remediation.
+Use [Report a vulnerability](https://github.com/mostafase/offline-ipc-training-toolkit/security/advisories/new) for suspected vulnerabilities, privacy bypasses or unsafe handling of data. If the form is unavailable, use a private contact method published by [@mostafase](https://github.com/mostafase). For a serious instructional concern, alert your local IPC lead if the toolkit is in use and contact the maintainer privately without facility or patient details.
+
+Include the affected toolkit version, operating system, browser, workflow, expected and observed behavior, and potential impact. Use synthetic examples. Keep passphrases, credentials, real backups, staff and patient information and identifiable facility data out of reports. Coordinate publication of vulnerability details with the maintainer.
+
+Use the public issue templates for ordinary software bugs, training corrections and accessibility barriers.
 
 ---
 
