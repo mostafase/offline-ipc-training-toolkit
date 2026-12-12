@@ -1,0 +1,7 @@
+dataelement,period,orgunit,categoryoptioncombo,attributeoptioncombo,value,storedby,lastupdated,comment,followup
+IPC_TRN_SESSIONS,202611,FACILITY_OU_01,,,1,ipc_toolkit_offline,2026-11-20,track:clinical,false
+IPC_TRN_MODULES_REV,202611,FACILITY_OU_01,,,4,ipc_toolkit_offline,2026-11-20,track:clinical,false
+IPC_TRN_QUIZ_ANS,202611,FACILITY_OU_01,,,5,ipc_toolkit_offline,2026-11-20,track:clinical,false
+IPC_TRN_QUIZ_CORR,202611,FACILITY_OU_01,,,4,ipc_toolkit_offline,2026-11-20,track:clinical,false
+IPC_TRN_QUIZ_PCT,202611,FACILITY_OU_01,,,80.0,ipc_toolkit_offline,2026-11-20,track:clinical,false
+IPC_TRN_PASS_FLAG,202611,FACILITY_OU_01,,,1,ipc_toolkit_offline,2026-11-20,track:clinical,false

@@ -1,0 +1,13 @@
+{
+  "format": "ipc-training-kit-encrypted-backup",
+  "formatVersion": 1,
+  "appVersion": "2.0.0",
+  "createdAt": "2026-11-20T09:00:00.000Z",
+  "mode": "practice",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iterations": 50000,
+  "cipher": "AES-256-GCM",
+  "saltB64": "JW66G38snOekAtr+cJncwQ==",
+  "ivB64": "UgsccpgA+jbK4qO3",
+  "ciphertextB64": "+RuVFMO5V+oGULE+XbjpdYbwiCXQ1wk/p7e/PVPD15p9alfyQADsjM04r5zhXMyNz0WFHIAGn5j/6L+7qo0uUYRmga2ukooP0lcePVz1sPQuICHdjuFRAzO6xva++1HrUg1ZDTpxK7yEwJgYY1WWx3pgCDibMBjvU5PboPYJJEb/AP6QCsp3VHtJt+M8BtsLjNjGQ02WAesOKMYSsJn5rFcRWkjaI5bZXgveEx0ZpxwHxdFIUripKRvIvsBKkNPUd+S2q+f4Nn1BLgxoERxQk6TIuJgzIej2Dy40KrPYPV/wa6JK+q4S6+qhxL0SjjJWAdE+EU+T7pfJTP6ShgB9tgBskmwFc8oR1IpXKtXsN/Beqx83bM+jZCQ3PD2Af4eVqD6hvAEh7lOpWHHxvr0VXqTQWbAVRE0j77OhxWifvU9vLmZZxZfrmkM3Ewe/aqBY1HaGucjpG79Xr7ry8nz7FMJ2Xv0LODRRBM+w5mXSe2VDNxc1iTgIWqP7QoiIOeSYX5xes17uyXYckrF67wvhasvD0O0ygmheF69/5PRm7C/ZiZdQ4QiLp9f6/+HX8zoqVIeKEznOHdqnDtt6fCY+QqIx0uNxEupWhJty6b3g44aqdKuumfGWrywq4f32de9ipYQFrdpO6AiIcwkJ5TIh6i8egrqEoz6IORNhsgLzIAV4TnBp2DIoo4yBk8L9Hj/C8XLEwl6nJWt6fsas2VDDNsnGz/zMEPzK2OzV0jNN61ZNI0O0TDj5kgfq3jx79ikb0Lh0QmIQ/fSZl2MzjvVFg3szW9cTN+Qc+qp44oIQTkHyjggX1K5naqFqwchxr7lCAQOWNXHb/M3YHxjW6nOuwDZO3az73BoGMGUd/V0KolgcnL4In7fnUEcQ2cDWMxBBrp2Qgh0PA2ZzTKaiwi/Y8J01/fjZMzP9cA5yhKXTDh5qxL1rKzhJyoXRhEj/et81n/4j+Q5U1O2I68fc6D7pNuxCUiNRjXEAb5XMRmckDa1grXj2VnVOplMnhIyViMkMM9Dx4gnoOw2ieLc6NIHZKc3IA5iDcl82VVW5L6juy6sTgMdHaMdXpA1MN1DDpoFqh9vjZJxCqjooO/3JtU+lko1+y+22If8Vsk0Qa5x8dKkIAiFlNB3HdgH1cAFhiilMzAeDGDPTqhAqIk4Gu1BLtjgZcAuY6D7oGn+TvT/cMI1QrqfVLbRWyruN4Lx3t9uj5whEsmmUEvMiAaPXJWRHkNxW9d9l7x1wfcLhezxfo9SNRzbkt8KNRh/OPb9tx6YZfSyBS9/Sortja8ayP+caH7GT4k6rvO28MLirE/2jvXivlJHt+gNVW73Xuj38t/y111nbNrj0hgX9IajepfBdw98pTV+YsvQBtfln3W/DKAiCxgzA/aRqTR3BMkb7zsyWggMyzTvNspPgBam4SyQtAJqzlVdMxxVuo3iI+SdXiIzOniFBFO5QA7lPpET/o2tMT+af0Lixl5q2di2DQLbo+sgSwhwylCXu3CxxfTxnF/q8D2RbpK7OIXcupAbbCpE2dHTMdbZQEORGEYvwfutGZI4dRFCI7HFcsms2UGNDMOs4p60iGV6olOktsUYvhf/vkFITI3BiOgA9UeYy5POlag=="
+}

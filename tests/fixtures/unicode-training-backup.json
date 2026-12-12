@@ -1,0 +1,52 @@
+{
+  "format": "ipc-training-kit-backup",
+  "formatVersion": 1,
+  "appVersion": "2.0.0",
+  "createdAt": "2026-11-20T10:30:00.000Z",
+  "mode": "facility",
+  "checksum": "14656c58",
+  "data": {
+    "schema": 2,
+    "settings": {
+      "facilityLabel": "مركز تدريب الأمل · 示范医院",
+      "activeTrack": "ipc_lead",
+      "language": "ar",
+      "passThreshold": 80,
+      "quickChecklist": {
+        "reviewedModule": false,
+        "usedJobAid": false,
+        "passedQuickCheck": false,
+        "checkedDevice": false,
+        "madeBackup": false
+      },
+      "dhis2": {
+        "orgUnit": "FACILITY_OU_UID",
+        "dataSet": "IPC_TRN_DATASET",
+        "period": ""
+      }
+    },
+    "progress": {
+      "reviewedModules": [
+        "m1",
+        "m2",
+        "m26",
+        "m30"
+      ],
+      "quizAnswers": {},
+      "bookmarks": []
+    },
+    "notes": [
+      {
+        "id": "n1",
+        "topicCode": "CHLORINE-AR",
+        "policySummary": "تحضير الكلور يومياً 1000 جزء بالمليون · 每日配制含氯消毒液",
+        "updatedDate": "2026-11-20"
+      }
+    ],
+    "meta": {
+      "nextId": 2,
+      "lastBackupAt": "2026-11-20T10:30:00.000Z",
+      "sessionsLogged": 0
+    }
+  }
+}

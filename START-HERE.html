@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+<title>Offline IPC Training &amp; Knowledge Toolkit v2.0.0 — Start Here</title>
+<style>
+  :root { --ink:#1d2433; --muted:#4a5568; --line:#c7cdd8; --bg:#f5f7fa; --blue:#12324f; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  main { max-width:880px; margin:0 auto; padding:1rem; }
+  header { background:var(--blue); color:#fff; padding:1rem; border-radius:10px; margin-bottom:1rem; }
+  header h1 { margin:0 0 .25rem; font-size:1.45rem; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1rem; margin:.75rem 0; }
+  .btn { display:inline-block; background:var(--blue); color:#fff; text-decoration:none; font-weight:700; padding:.65rem 1.1rem; border-radius:8px; margin:.25rem .25rem .25rem 0; }
+  .btn.sec { background:#fff; color:var(--blue); border:2px solid var(--blue); }
+  ul, ol { padding-left:1.25rem; }
+  li { margin:.35rem 0; }
+  code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.9em; background:#eef1f5; padding:1px 4px; border-radius:4px; }
+  footer { font-size:.88rem; color:var(--muted); margin-top:1.5rem; border-top:1px solid var(--line); padding-top:.75rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Offline IPC Training &amp; Knowledge Toolkit (v2.0.0)</h1>
+    <p style="margin:0">Offline IPC training curriculum (12 Fast Essentials or 30 Deep-Dive English Modules + 50-Entry Synthesized Literature Compendium), 12 interactive training job aids &amp; practice references across 117 conditions, 1,060 practice questions, Web Crypto backups, aggregate DHIS2 export generator, and printable facilitator kit.</p>
+  </header>
+
+  <div class="card">
+    <h2 style="margin-top:0">1. Open the Offline Training App or Print the Facilitator Kit</h2>
+    <p>Runs from a single self-contained HTML file with no servers, no internet, and no user accounts. <strong>Interface available in 6 languages</strong> (<strong>English, العربية RTL, 中文, Français, Русский, Español</strong>); lessons, job-aid reference rows, quiz items, and printable sheets remain in English (see <a href="docs/TRANSLATING.md">per-locale coverage matrix</a>).</p>
+    <p><strong>Medical &amp; Educational Disclaimer:</strong> This toolkit is an <strong>educational and operational training aid only — NOT formally clinically validated</strong> (<code>untested</code> by independent human consultant clinicians). It is <strong>not</strong> a certified medical device, clinical decision support system, or substitute for clinical judgment, approved facility policies, or manufacturer IFUs. Practice quiz scores do not authorize independent clinical work. Complete <a href="field-kit/ipc-lead-review-and-pilot-checklist.html">Sheet 9</a> before any care-area training use. Designed for <strong>aggregate training data</strong>: keep personal names, staff IDs, patient details, and small-cohort identifiers out of all fields and exports. See <a href="DISCLAIMER.md">Disclaimer &amp; Exported Field Allowlist</a>, <a href="docs/CONTENT-AUDIT-AND-VALIDATION-STATUS.md">Review Gates</a>, and <a href="SECURITY.md">Security &amp; Data Lifecycle</a>.</p>
+    <p><strong>First step:</strong> Extract the archive into <strong>one permanent folder</strong> before opening (never run inside a <code>.zip</code> preview; <code>file://</code> browser storage can vary by browser, file location and profile). Run <strong>Check this device</strong> on target facility hardware, and use <strong>Download Encrypted Backup</strong> or <strong>Save Portable HTML Copy</strong> to protect progress.</p>
+    <p>
+      <a class="btn" href="ipc-training-kit.html">Open Training &amp; Knowledge App (ipc-training-kit.html)</a>
+      <a class="btn sec" href="field-kit/quick-start.html">One-Page Quick Start</a>
+      <a class="btn sec" href="field-kit/index.html">Facilitator Kit (9 Printable Sheets)</a>
+      <a class="btn sec" href="field-kit/ALL-PRINTABLE-SHEETS.html">All 9 Sheets in One File</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0">2. What’s Inside v2.0.0</h2>
+    <ol>
+      <li><strong>Dual-Mode English Curriculum &amp; Literature Compendium:</strong> Toggle anytime between <strong>Simple Fast Essentials (12 Core Modules · 30 Core Qs)</strong> and <strong>Extended Deep-Dive &amp; Full Literature (30 Modules · 50 Synthesized WHO/CDC/APIC/SHEA/ASTM Literature Summaries · SOP Checklists)</strong>.</li>
+      <li><strong>12 Interactive Training Job Aids &amp; Practice References:</strong> (1) 117-Card CDC Appendix A &amp; LTC Enhanced Barrier Precautions Lookup, (2) PPE &amp; ASTM/NIOSH/PB70/VHF Buddy Practice Selector, (3) Spaulding &amp; 44 Reusable Device Lookup, (4) Liquid Bleach, HTH Powder &amp; NaDCC Tablet Calculator + Biocide Spectrum, (5) WHO Local ABHR Batch + Ward <code>L/1,000 pt-days</code> Calculator, (6) Airborne ACH Clearance &amp; HVAC Checker, (7) Construction ICRA Practice Permit Generator, (8) Exposure PEP Training Reference, (9) HAI Surveillance / DUR / SIR / Outbreak RR / Pooled HH Calculator, (10) All-or-None Care Bundles Scorer, (11) WHO IPCAF 800-Point Scorer, and (12) Waste &amp; UN 3373/2814 Lookup.</li>
+      <li><strong>1,060 English Practice Questions &amp; 25-Q Practice Exam:</strong> 30-per-page pagination, filters, <strong>Draw 25-Q Practice Exam</strong> mode, and evidence-linked rationales (separate observed return demonstration required via Sheets 4–5).</li>
+      <li><strong>Offline Recovery, Encryption Scope &amp; DHIS2 Administrator Export:</strong> Optional <code>AES-256-GCM</code> encrypted backups &amp; shared-workstation browser storage UI lock, <code>IndexedDB</code> mirror + <strong>Portable HTML Copies</strong>, N-days backup freshness banner, OWASP CSV formula guard, and aggregate <strong>DHIS2 <code>dataValueSets</code> JSON &amp; 10-column CSV template</strong> for staging dry-run testing with a DHIS2 administrator.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2 style="margin-top:0">3. All Included Files</h2>
+    <ul>
+      <li><a href="ipc-training-kit.html"><code>ipc-training-kit.html</code></a> — Single-file offline IPC training application (source available in <code>src/</code>; compiled deterministically via <code>tools/build_toolkit.py</code>).</li>
+      <li><a href="field-kit/index.html"><code>field-kit/</code></a> — Zero-script printable facilitator &amp; competency kit (<a href="field-kit/ALL-PRINTABLE-SHEETS.html">all 9 sheets combined</a> + standalone A4/US Letter sheets).</li>
+      <li><a href="evidence/evidence-register.html"><code>evidence/evidence-register.html</code></a> (<a href="evidence/evidence-register.csv">CSV</a>) — 75-entry offline source &amp; design register (72 external references with <code>2026-11</code> URL availability checks + 3 design entries).</li>
+      <li><a href="docs/CONTENT-AUDIT-AND-VALIDATION-STATUS.md"><code>docs/CONTENT-AUDIT-AND-VALIDATION-STATUS.md</code></a>, <a href="docs/DHIS2-INTEGRATION.md"><code>docs/DHIS2-INTEGRATION.md</code></a>, <a href="docs/DEVICE-TESTING.md"><code>docs/DEVICE-TESTING.md</code></a>, <a href="docs/TRANSLATING.md"><code>docs/TRANSLATING.md</code></a>, <a href="docs/DEPENDENCY-REVIEW.md"><code>docs/DEPENDENCY-REVIEW.md</code></a>, &amp; <a href="SECURITY.md"><code>SECURITY.md</code></a>.</li>
+      <li><code>tools/ipc_train_tool.py</code> &amp; <code>tools/build_release.py</code> — Standard-library Python 3 CLI for backup validation, CSV aggregation, DHIS2 export, catalog verification, and deterministic release ZIP + SHA-256 packaging.</li>
+    </ul>
+  </div>
+
+  <footer>
+    Offline IPC Training &amp; Knowledge Toolkit v2.0.0 · Educational &amp; operational training aid only (not a medical device; not formally clinically validated) · Keep personal names, IDs, and patient details out · Source available for noncommercial use · Owner: @mostafase · <a href="LICENSE.md">Licenses</a> · <a href="LICENSE">Code</a>: PolyForm Noncommercial 1.0.0 · <a href="LICENSE-CONTENT.md">Training materials</a>: CC BY-NC-SA 4.0 · <a href="SECURITY.md">Security</a>.
+  </footer>
+</main>
+</body>
+</html>

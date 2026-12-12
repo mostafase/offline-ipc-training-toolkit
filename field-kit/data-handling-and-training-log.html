@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+  <title>Role-Based Training Log &amp; Data-Handling Plan – Offline IPC Training Toolkit v2.0.0</title>
+  <style>
+    @page { size: auto; margin: 11mm; }
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #000; background: #fff; margin: 0; padding: 8px; font-size: 11.5px; line-height: 1.32; }
+    .page { max-width: 190mm; margin: 0 auto; }
+    .nav-bar { margin-bottom: 6px; padding-bottom: 3px; border-bottom: 1px solid #444; font-size: 11px; }
+    .nav-bar a { color: #000; text-decoration: underline; margin-right: 12px; }
+    h1 { font-size: 16.5px; margin: 0 0 4px 0; border-bottom: 2px solid #000; padding-bottom: 2px; }
+    h2 { font-size: 12.5px; margin: 8px 0 3px 0; border-bottom: 1px solid #000; text-transform: uppercase; }
+    .banner { border: 1.5px solid #000; background: #f2f2f2; padding: 4px 7px; margin-bottom: 6px; font-weight: bold; text-align: center; }
+    table { width: 100%; border-collapse: collapse; margin-bottom: 7px; }
+    th, td { border: 1px solid #000; padding: 4px 5px; text-align: left; vertical-align: top; font-size: 10.8px; }
+    th { background: #e9e9e9; }
+    footer { margin-top: 8px; padding-top: 4px; border-top: 1px solid #000; font-size: 10px; text-align: center; }
+    footer a { color: #000; }
+    @media print {
+      body { padding: 0; font-size: 10.5px; }
+      .nav-bar { display: none; }
+      .page { max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="nav-bar">
+      <a href="index.html">← Field Kit Index</a>
+      <a href="../ipc-training-kit.html">Open App</a>
+      <a href="../evidence/evidence-register.html">Evidence Register</a>
+    </div>
+
+    <h1>Anonymous Role-Based Training Log &amp; Facility Data-Handling Plan</h1>
+    <div class="banner">
+      Aggregate Training Data Rule [E-40]: Do NOT record personal names, employee/national IDs, patient details, or HR disciplinary notes in this log or in the app. Use role groups and anonymous session tallies only.
+    </div>
+
+    <h2>1. Anonymous Workshop Competency Tally (By Role &amp; Area Code) [E-01, E-04, E-40]</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 12%;">Date</th>
+          <th style="width: 13%;">Area Code</th>
+          <th style="width: 18%;">Role Group</th>
+          <th style="width: 17%;">Modules Covered</th>
+          <th style="width: 12%;">Staff Trained (#)</th>
+          <th style="width: 14%;">Passed ≥ Threshold (#)</th>
+          <th style="width: 14%;">Return-Demo Passed (#)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>____-__-__</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>____-__-__</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>____-__-__</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>____-__-__</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>____-__-__</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+    </table>
+    <p style="margin:0 0 5px 0;font-size:10.5px;"><em>If your facility needs individual HR/credentialing records by staff name, keep those strictly inside the facility's approved HR/training system—never inside this offline toolkit [E-40].</em></p>
+
+    <h2>2. Local Device, Storage &amp; Backup Plan (Complete Before Facility Training Rollout) [E-40, E-41]</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 28%;">Safeguard Area</th>
+          <th style="width: 72%;">Facility Rule / Local Assignment (Fill In)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Approved Training Device(s) &amp; Browser</strong></td><td>Device label (e.g., IPC-LAPTOP-01): ___________________ · Verified browser: ___________________ · Screen lock PIN/password enabled: ☐ Yes</td></tr>
+        <tr><td><strong>Permanent Folder Path</strong></td><td>Fixed local folder (never inside cloud-synced folders unless approved): ____________________________________________________</td></tr>
+        <tr><td><strong>Backup Schedule &amp; Storage</strong></td><td>Export <code>.json</code> backup frequency (recommended weekly / after workshops): _______________ · Approved backup location: _____________________________</td></tr>
+        <tr><td><strong>Local Pass Threshold &amp; Policy Notes</strong></td><td>Facility quiz pass threshold (app default 80%): _____% · Local policy exceptions documented in Notes: ☐ Yes</td></tr>
+        <tr><td><strong>Retention &amp; Disposal</strong></td><td>Keep workshop logs &amp; old backup files for: _________ months, then shred paper / securely delete old backups.</td></tr>
+      </tbody>
+    </table>
+
+    <p style="margin:6px 0 0 0"><strong>Approved by (Role, not personal signature required here unless local binder policy requires):</strong> IPC Focal Person / Facility Lead · Date: ____-__-__</p>
+
+    <footer>
+      <strong>Educational &amp; operational training aid only — NOT a medical device or clinical decision system; verify against facility SOPs &amp; product IFUs.</strong><br>
+      Offline IPC Training &amp; Knowledge Toolkit v2.0.0 · Original text © 2026 @mostafase · CC BY-NC-SA 4.0 · Sources: <a href="../evidence/evidence-register.html">evidence/evidence-register.html</a>
+    </footer>
+  </div>
+</body>
+</html>

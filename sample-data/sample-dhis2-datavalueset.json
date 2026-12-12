@@ -1,0 +1,38 @@
+{
+  "dataSet": "IPC_TRN_DATASET",
+  "completeDate": "2026-11-20",
+  "period": "202611",
+  "orgUnit": "FACILITY_OU_01",
+  "dataValues": [
+    {
+      "dataElement": "IPC_TRN_SESSIONS",
+      "value": "1",
+      "comment": "track:clinical"
+    },
+    {
+      "dataElement": "IPC_TRN_MODULES_REV",
+      "value": "4",
+      "comment": "track:clinical"
+    },
+    {
+      "dataElement": "IPC_TRN_QUIZ_ANS",
+      "value": "5",
+      "comment": "track:clinical"
+    },
+    {
+      "dataElement": "IPC_TRN_QUIZ_CORR",
+      "value": "4",
+      "comment": "track:clinical"
+    },
+    {
+      "dataElement": "IPC_TRN_QUIZ_PCT",
+      "value": "80.0",
+      "comment": "track:clinical"
+    },
+    {
+      "dataElement": "IPC_TRN_PASS_FLAG",
+      "value": "1",
+      "comment": "track:clinical"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "format": "ipc-training-kit-backup",
+  "formatVersion": 1,
+  "appVersion": "2.0.0",
+  "createdAt": "2026-11-20T09:00:00.000Z",
+  "mode": "practice",
+  "checksum": "eafe384f",
+  "data": {
+    "schema": 2,
+    "settings": {
+      "facilityLabel": "PRACTICE-CLINIC",
+      "activeTrack": "clinical",
+      "language": "en",
+      "passThreshold": 80,
+      "quickChecklist": {
+        "reviewedModule": true,
+        "usedJobAid": true,
+        "passedQuickCheck": true,
+        "checkedDevice": false,
+        "madeBackup": false
+      },
+      "dhis2": {
+        "orgUnit": "FACILITY_OU_01",
+        "dataSet": "IPC_TRN_DATASET",
+        "period": "202611"
+      }
+    },
+    "progress": {
+      "reviewedModules": [
+        "m1",
+        "m2",
+        "m4",
+        "m19"
+      ],
+      "quizAnswers": {
+        "q1": {
+          "choice": 1,
+          "correct": true
+        },
+        "q2": {
+          "choice": 1,
+          "correct": true
+        },
+        "q14": {
+          "choice": 1,
+          "correct": true
+        },
+        "q55": {
+          "choice": 1,
+          "correct": true
+        },
+        "q15": {
+          "choice": 0,
+          "correct": false
+        }
+      },
+      "bookmarks": [
+        "m2",
+        "m5",
+        "iso-cdiff"
+      ]
+    },
+    "notes": [
+      {
+        "id": "n1",
+        "topicCode": "HYPOCHLORITE",
+        "policySummary": "Practice example: ward uses 5% liquid bleach; mix 1:50 (1,000 ppm) fresh every 24 h.",
+        "updatedDate": "2026-11-20"
+      },
+      {
+        "id": "n2",
+        "topicCode": "N95-FITTEST",
+        "policySummary": "Practice example: airborne isolation requires annual fit-tested N95; check seal before entry.",
+        "updatedDate": "2026-11-20"
+      }
+    ],
+    "meta": {
+      "nextId": 3,
+      "lastBackupAt": "2026-11-20T09:00:00.000Z",
+      "sessionsLogged": 1
+    }
+  }
+}

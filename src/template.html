@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<!--
+  Offline IPC Training & Knowledge Toolkit — Comprehensive Evidence-Based IPC Curriculum,
+  12 Interactive Clinical Job Aids, 1,050+ Competency Cases/Questions, DHIS2 Bridge & Facilitator App.
+  Version 2.0.0 · Code: PolyForm Noncommercial 1.0.0 · Training text: CC BY-NC-SA 4.0.
+  Required Notice: Copyright (c) 2026 mostafase (https://github.com/mostafase)
+
+  Includes two selectable depth modes:
+    - Simple Fast Essentials (12 Concise Core Modules + 30-Question Rapid Check)
+    - Extended Deep-Dive & Full Literature (30 Comprehensive Modules + Literature Compendium
+      + SOP Checklists + 1,050+ Case Scenarios & Competency Exam Bank)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; font-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Offline IPC Training &amp; Knowledge Toolkit</title>
+<style>
+  :root {
+    --ink: #1d2433; --muted: #4a5568; --line: #c7cdd8; --bg: #f5f7fa; --card: #ffffff;
+    --navy: #12324f; --green: #1b7f3b; --green-bg: #e7f6ec; --red: #b42318; --red-bg: #fdecea;
+    --amber: #8a4b00; --amber-bg: #fff4e0; --blue: #175cd3; --blue-bg: #e8f0fe;
+    --purple: #5b2d90; --purple-bg: #f3ecfb; --teal: #0e6f65; --teal-bg: #e6f6f4; --focus: #ffbf47;
+  }
+  * { box-sizing: border-box; }
+  html { font-size: 16.5px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+         color: var(--ink); background: var(--bg); line-height: 1.5; }
+  header { background: var(--navy); color: #fff; padding: .55rem .85rem; display: flex; flex-wrap: wrap; gap: .4rem .75rem; align-items: center; }
+  header .brand { font-weight: 700; font-size: 1.06rem; margin-right: auto; }
+  .badge { display: inline-block; padding: .15rem .55rem; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+  .badge.practice { background: #ffd666; color: #3d2a00; }
+  .badge.facility { background: #d1f0dc; color: #0b3d1d; }
+  .badge.ext { background: var(--purple-bg); color: var(--purple); border: 1px solid #cdb4eb; }
+  .badge.lit { background: var(--teal-bg); color: var(--teal); border: 1px solid #9ad9d1; }
+  .badge.ev { background: #eef2f7; color: var(--navy); border: 1px solid #b8c4d4; font-family: ui-monospace, monospace; font-size: .76rem; }
+  .badge.tier-contact { background: #fff4e0; color: #5c3300; border: 1px solid #e6b86a; }
+  .badge.tier-ebp { background: #fef3f2; color: #7a271a; border: 1px solid #fecdca; }
+  .badge.tier-droplet { background: #e8f0fe; color: #0b2f6b; border: 1px solid #9abbf0; }
+  .badge.tier-airborne { background: #fdecea; color: #6b130b; border: 1px solid #f2b3ab; }
+  .badge.tier-standard { background: #e7f6ec; color: #0b3d1d; border: 1px solid #9fd8b0; }
+  #saveStatus { font-size: .85rem; padding: .15rem .5rem; border-radius: 6px; background: rgba(255,255,255,.14); }
+  #saveStatus.ok::before { content: "\2714\FE0E  "; }
+  #saveStatus.bad { background: var(--red); color: #fff; font-weight: 700; }
+  #saveStatus.bad::before { content: "\26A0\FE0E  "; }
+  #backupAlertBar { background: var(--amber-bg); color: #4d2a00; border-bottom: 2px solid #e6a83a; padding: .42rem .85rem; display: none; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; font-size: .88rem; font-weight: 600; }
+  #backupAlertBar.show { display: flex; }
+  #backupAlertBar.fresh { background: #eef4fb; color: var(--navy); border-bottom: 1px solid #cbd7e6; font-weight: 500; }
+  nav#tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: #0c2238; }
+  nav#tabs button { border: 0; border-radius: 0; background: #1d4a73; color: #fff; min-height: 46px; font-size: .9rem; padding: .35rem; cursor: pointer; font-weight: 600; }
+  nav#tabs button[aria-current="page"] { background: #fff; color: var(--navy); font-weight: 700; }
+  @media (min-width: 760px) { nav#tabs { grid-template-columns: repeat(6, 1fr); } }
+  main { max-width: 980px; margin: 0 auto; padding: .75rem; }
+  h1 { font-size: 1.32rem; margin: .35rem 0 .6rem; }
+  h2 { font-size: 1.13rem; margin: .85rem 0 .45rem; }
+  h3 { font-size: .98rem; margin: .7rem 0 .35rem; }
+  p { margin: .4rem 0; }
+  ul, ol { padding-left: 1.3rem; margin: .35rem 0; }
+  li { margin: .24rem 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: .85rem; margin: .6rem 0; }
+  .muted { color: var(--muted); font-size: .88rem; }
+  .row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+  .grid2 { display: grid; grid-template-columns: 1fr; gap: .55rem; }
+  .grid3 { display: grid; grid-template-columns: 1fr; gap: .55rem; }
+  @media (min-width: 600px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 760px) { .grid3 { grid-template-columns: 1fr 1fr 1fr; } }
+  button, .btn { font: inherit; min-height: 44px; padding: .45rem .85rem; border-radius: 8px; border: 2px solid var(--navy);
+                 background: #fff; color: var(--navy); cursor: pointer; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; text-align: center; }
+  button.primary, .btn.primary { background: var(--navy); color: #fff; }
+  button.purple { border-color: var(--purple); background: var(--purple); color: #fff; }
+  button.teal { border-color: var(--teal); background: var(--teal); color: #fff; }
+  button.danger { border-color: var(--red); color: var(--red); }
+  button.danger.solid { background: var(--red); color: #fff; }
+  button.sm { min-height: 44px; padding: .32rem .68rem; font-size: .86rem; }
+  button.wide { width: 100%; }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+  label { display: block; font-weight: 600; margin: .4rem 0 .18rem; font-size: .92rem; }
+  label.inline { display: inline-flex; gap: .45rem; align-items: center; font-weight: 500; cursor: pointer; min-height: 44px; }
+  input, select, textarea { font: inherit; width: 100%; min-height: 44px; padding: .4rem .58rem; border: 2px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
+  input[type="checkbox"], input[type="radio"] { width: 20px; height: 20px; min-height: 20px; flex: none; }
+  textarea { min-height: 6.5rem; font-family: ui-monospace, monospace; font-size: .84rem; }
+  .field-error { color: var(--red); font-weight: 600; font-size: .9rem; margin-top: .3rem; }
+  .msg { padding: .6rem .8rem; border-radius: 8px; margin: .5rem 0; font-weight: 500; }
+  .msg.ok { background: var(--green-bg); color: #0b3d1d; border: 1px solid #9fd8b0; }
+  .msg.bad { background: var(--red-bg); color: #6b130b; border: 1px solid #f2b3ab; }
+  .msg.warn { background: var(--amber-bg); color: #4d2a00; border: 1px solid #f5c98a; }
+  .msg.info { background: var(--blue-bg); color: #0b2f6b; border: 1px solid #b3c9f5; }
+  .msg.ext { background: var(--purple-bg); color: #2e1652; border: 1px solid #cdb4eb; }
+  .privacy { border-left: 6px solid var(--blue); }
+  .pitfall { border-left: 5px solid #d98c00; background: var(--amber-bg); padding: .55rem .75rem; border-radius: 6px; margin: .5rem 0; }
+  .ext-card { border-left: 6px solid var(--purple); background: #fdfbff; }
+  .lit-card { border-left: 6px solid var(--teal); background: #f8fcfb; }
+  .depth-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; background: #eef2f7; border: 2px solid var(--navy); border-radius: 10px; padding: .55rem .75rem; margin: .5rem 0; }
+  .depth-bar.full-active { background: var(--purple-bg); border-color: var(--purple); }
+  .subnav { display: grid; grid-template-columns: repeat(2, 1fr); gap: .38rem; margin: .35rem 0 .65rem; }
+  @media (min-width: 640px) { .subnav { grid-template-columns: repeat(4, 1fr); } }
+  @media (min-width: 900px) { .subnav { grid-template-columns: repeat(6, 1fr); } }
+  .subnav button { font-size: .84rem; padding: .35rem .45rem; min-height: 44px; }
+  .subnav button[aria-current="page"] { background: var(--navy); color: #fff; }
+  .mod-card { border-left: 6px solid var(--navy); }
+  .mod-card.ext-mod { border-left-color: var(--purple); }
+  .mod-card.reviewed { border-left-color: var(--green); }
+  .steps li { margin: .32rem 0; }
+  .done::before { content: "\2714\FE0E  "; color: var(--green); font-weight: 700; }
+  .todo::before { content: "\25CB  "; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: .9rem; background: #fff; margin: .45rem 0; }
+  th, td { border: 1px solid var(--line); padding: .38rem .5rem; text-align: left; vertical-align: top; }
+  th { background: #eef2f7; font-weight: 700; }
+  .table-wrap { overflow-x: auto; }
+  .quiz-opt { display: flex; gap: .55rem; align-items: center; padding: .45rem .62rem; border: 2px solid var(--line); border-radius: 8px; margin: .32rem 0; font-weight: 500; min-height: 44px; cursor: pointer; }
+  .quiz-opt.selected { border-color: var(--navy); background: var(--blue-bg); }
+  .pager-bar { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; justify-content: space-between; background: #eef2f7; border: 1px solid var(--line); border-radius: 8px; padding: .45rem .7rem; margin: .55rem 0; }
+  #toast { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); max-width: 92vw; z-index: 50; }
+  #toast div { background: var(--navy); color: #fff; padding: .7rem 1rem; border-radius: 10px; box-shadow: 0 4px 18px rgba(0,0,0,.25); font-weight: 600; }
+  .modal-back { position: fixed; inset: 0; background: rgba(10,20,35,.6); display: flex; align-items: center; justify-content: center; padding: 1rem; z-index: 60; }
+  .modal { background: #fff; border-radius: 12px; padding: 1rem; max-width: 560px; width: 100%; max-height: 92vh; overflow: auto; }
+  .kit-preview-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: .6rem; margin: .6rem 0; }
+  .fk-doc { display: block; color: #000; background: #fff; text-align: left; }
+  .fk-doc table { font-size: inherit; }
+  .fk-pack-sep { border-top: 2px dashed var(--line); margin: 1.25rem 0; padding-top: 1rem; }
+  .clean-exit-bar { background: var(--amber-bg); border: 2px solid #d98c00; border-radius: 8px; padding: .5rem .7rem; margin-bottom: .6rem; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; justify-content: space-between; font-size: .9rem; }
+  body.clean-print-mode { background: #fff; }
+  body.clean-print-mode header, body.clean-print-mode #backupAlertBar, body.clean-print-mode nav#tabs, body.clean-print-mode .clean-hide { display: none !important; }
+  body.clean-print-mode main#view { max-width: 100%; padding: .35rem; margin: 0; }
+  body.clean-print-mode .kit-preview-wrap { border: 0; padding: 0; margin: 0; }
+  #printArea { display: none; }
+  .app-footer { max-width: 1120px; margin: 1.25rem auto 1.5rem; padding: .75rem 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .83rem; line-height: 1.45; }
+  @media print {
+    header, #backupAlertBar, nav, main, #appFooter, #toast, .modal-back, .no-print, .clean-exit-bar { display: none !important; }
+    #printArea { display: block !important; padding: 0; }
+    body { background: #fff; font-size: 10.5pt; }
+    #printArea:not(.fk-print-mode) table { font-size: 9.5pt; }
+    #printArea.fk-print-mode .nav-bar { display: none !important; }
+    #printArea.fk-print-mode .fk-pack-sep { border-top: 0; margin: 0; padding: 0; page-break-before: always; break-before: page; }
+  }
+  [dir="rtl"] header .brand { margin-right: 0; margin-left: auto; }
+  [dir="rtl"] .privacy { border-left: 1px solid var(--line); border-right: 6px solid var(--blue); }
+  [dir="rtl"] .mod-card { border-left: 1px solid var(--line); border-right: 6px solid var(--navy); }
+  [dir="rtl"] .mod-card.ext-mod { border-left-color: var(--line); border-right-color: var(--purple); }
+  [dir="rtl"] .mod-card.reviewed { border-left-color: var(--line); border-right-color: var(--green); }
+  [dir="rtl"] .ext-card { border-left: 1px solid var(--line); border-right: 6px solid var(--purple); }
+  [dir="rtl"] .lit-card { border-left: 1px solid var(--line); border-right: 6px solid var(--teal); }
+  [dir="rtl"] .pitfall { border-left: 0; border-right: 5px solid #d98c00; }
+  [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+  [dir="rtl"] ul, [dir="rtl"] ol { padding-left: 0; padding-right: 1.3rem; }
+  [dir="rtl"] .fk-doc { direction: ltr; text-align: left; }
+  [dir="rtl"] .fk-doc th, [dir="rtl"] .fk-doc td { text-align: left; }
+  [dir="rtl"] .fk-doc ul, [dir="rtl"] .fk-doc ol { padding-left: 1.3rem; padding-right: 0; }
+</style>
+<style id="kitDocStyle"></style>
+</head>
+<body>
+<noscript>
+  <div style="padding:1rem;background:#fdecea;color:#6b130b;font-weight:700">
+    JavaScript is disabled. Open the printable sheets in field-kit/ALL-PRINTABLE-SHEETS.html instead.
+  </div>
+</noscript>
+<header>
+  <div class="brand" id="brand">Offline IPC Training &amp; Knowledge Toolkit</div>
+  <span id="modeBadge" class="badge"></span>
+  <span id="saveStatus" role="status" aria-live="polite"></span>
+</header>
+<div id="backupAlertBar" role="region" aria-label="Backup status"></div>
+<nav id="tabs" aria-label="Main"></nav>
+<main id="view" tabindex="-1"></main>
+<footer id="appFooter" class="app-footer no-print clean-hide" role="contentinfo"></footer>
+<div id="toast" aria-live="assertive"></div>
+<div id="modalRoot"></div>
+<section id="printArea" aria-hidden="true"></section>
+
+<script id="ipc-train-core">
+/* __SLOT_CORE__ */
+</script>
+<script id="ipc-data">
+/* __SLOT_DATA__ */
+</script>
+<script id="ipc-strings">
+/* __SLOT_STRINGS__ */
+</script>
+<!-- PORTABLE-SNAPSHOT-START -->
+<!-- PORTABLE-SNAPSHOT-END -->
+<!-- EMBEDDED-KIT-START -->
+<!-- EMBEDDED-KIT-END -->
+<script id="ipc-app">
+/* __SLOT_APP__ */
+</script>
+</body>
+</html>
